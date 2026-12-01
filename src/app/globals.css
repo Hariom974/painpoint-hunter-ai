@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply bg-bg text-text antialiased;
+}
+
+:focus-visible {
+  @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-bg;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.35);
+}
+
+/* Subtle, single hero glow, kept intentionally minimal */
+.hero-glow {
+  background:
+    radial-gradient(60% 50% at 50% 0%, rgba(139, 92, 246, 0.22) 0%, rgba(9, 11, 16, 0) 70%),
+    radial-gradient(40% 40% at 90% 10%, rgba(56, 189, 248, 0.10) 0%, rgba(9, 11, 16, 0) 70%);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #252c3a transparent;
+}
